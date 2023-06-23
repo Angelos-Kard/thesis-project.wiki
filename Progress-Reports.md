@@ -1,4 +1,6 @@
-# Report No. 2 - 14/05/2023
+# Report No. 2 - 23/06/2023
+
+- Ολοκλήρωση beginner tutorial για Hololens 2
 
 ***
 # Report No. 1 - 07/05/2023
